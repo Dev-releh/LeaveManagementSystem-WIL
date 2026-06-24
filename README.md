@@ -26,7 +26,7 @@ An integrated Leave Management System designed for public institutions to automa
 ---
 
 ## 📂 Project Artifacts
-- [📄 Project Report (PDF)](./GROUP%20K%20-%20221001482%20Phase%202.pdf)
+- [📄 Project Report (PDF)](https://docs.google.com/document/d/1SoyjeE_nhpProMl0AtIeon9pfEQu4g0t/edit?usp=sharing&ouid=117755646174754839430&rtpof=true&sd=true)
 - [📦 Integrated Code (ZIP)](./group%20k%20final%20sub%20221001402%20Integrated.zip)
 
 ---
